@@ -2,6 +2,6 @@ Welcome to the node wiki!
 
 <table>
 <tr>
-<td style="color:red">aaa</td>
+<td style="color:red;"><span style="color:red;">aaa</span></td>
 </tr>
 </table>
